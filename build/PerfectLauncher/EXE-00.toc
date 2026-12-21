@@ -1,0 +1,1188 @@
+('E:\\Perfect Launcher\\PerfectLauncher\\dist\\PerfectLauncher.exe',
+ False,
+ False,
+ False,
+ ['E:\\Perfect Launcher\\PerfectLauncher\\assets/icon.ico'],
+ versioninfo.VSVersionInfo(ffi=versioninfo.FixedFileInfo(filevers=(1, 6, 0, 0), prodvers=(1, 6, 0, 0), mask=0x3f, flags=0x0, OS=0x40004, fileType=1, subtype=0x0, date=(0, 0)), kids=[versioninfo.StringFileInfo([versioninfo.StringTable('040904B0', [versioninfo.StringStruct('CompanyName', 'PerfectLauncher'), versioninfo.StringStruct('FileDescription', 'PerfectLauncher - launcher de Minecraft'), versioninfo.StringStruct('FileVersion', '1.6.0.0'), versioninfo.StringStruct('InternalName', 'PerfectLauncher'), versioninfo.StringStruct('LegalCopyright', 'PerfectLauncher'), versioninfo.StringStruct('OriginalFilename', 'PerfectLauncher.exe'), versioninfo.StringStruct('ProductName', 'PerfectLauncher'), versioninfo.StringStruct('ProductVersion', '1.6.0.0')])]), versioninfo.VarFileInfo([versioninfo.VarStruct('Translation', [1033, 1200])])]),
+ False,
+ False,
+ b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<assembly xmlns='
+ b'"urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">\n  <trustInfo x'
+ b'mlns="urn:schemas-microsoft-com:asm.v3">\n    <security>\n      <requested'
+ b'Privileges>\n        <requestedExecutionLevel level="asInvoker" uiAccess='
+ b'"false"/>\n      </requestedPrivileges>\n    </security>\n  </trustInfo>\n  '
+ b'<compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">\n    <'
+ b'application>\n      <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f'
+ b'0}"/>\n      <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>\n '
+ b'     <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"/>\n      <s'
+ b'upportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"/>\n      <supporte'
+ b'dOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>\n    </application>\n  <'
+ b'/compatibility>\n  <application xmlns="urn:schemas-microsoft-com:asm.v3">'
+ b'\n    <windowsSettings>\n      <longPathAware xmlns="http://schemas.micros'
+ b'oft.com/SMI/2016/WindowsSettings">true</longPathAware>\n    </windowsSett'
+ b'ings>\n  </application>\n  <dependency>\n    <dependentAssembly>\n      <ass'
+ b'emblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version='
+ b'"6.0.0.0" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" langua'
+ b'ge="*"/>\n    </dependentAssembly>\n  </dependency>\n</assembly>',
+ True,
+ False,
+ None,
+ None,
+ None,
+ 'E:\\Perfect '
+ 'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\PerfectLauncher.pkg',
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'E:\\Perfect Launcher\\PerfectLauncher\\build\\PerfectLauncher\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_setuptools',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyside6',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('main', 'E:\\Perfect Launcher\\PerfectLauncher\\main.py', 'PYSOURCE'),
+  ('python314.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.dll',
+   'BINARY'),
+  ('PySide6\\opengl32sw.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\opengl32sw.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qcertonlybackend.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qcertonlybackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qopensslbackend.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qopensslbackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qschannelbackend.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qschannelbackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\networkinformation\\qnetworklistmanager.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\networkinformation\\qnetworklistmanager.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qdirect2d.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qdirect2d.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qsvg.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qsvg.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qgif.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qgif.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qoffscreen.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qoffscreen.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qwindows.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qwindows.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qminimal.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qminimal.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qwebp.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\iconengines\\qsvgicon.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qtiff.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qtiff.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qwbmp.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qwbmp.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qjpeg.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qpdf.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qpdf.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qico.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qico.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qtga.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforminputcontexts\\qtvirtualkeyboardplugin.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforminputcontexts\\qtvirtualkeyboardplugin.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qicns.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qicns.dll',
+   'BINARY'),
+  ('_multiprocessing.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('_zstd.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_zstd.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('_decimal.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('select.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('_uuid.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_uuid.pyd',
+   'EXTENSION'),
+  ('charset_normalizer\\cd.cp314-win_amd64.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\charset_normalizer\\cd.cp314-win_amd64.pyd',
+   'EXTENSION'),
+  ('charset_normalizer\\md.cp314-win_amd64.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\charset_normalizer\\md.cp314-win_amd64.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtNetwork.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\QtNetwork.pyd',
+   'EXTENSION'),
+  ('shiboken6\\Shiboken.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\shiboken6\\Shiboken.pyd',
+   'EXTENSION'),
+  ('_wmi.pyd',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_wmi.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtWidgets.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\QtWidgets.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtSvg.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\QtSvg.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtGui.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\QtGui.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtCore.pyd',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\QtCore.pyd',
+   'EXTENSION'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('VCRUNTIME140.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Core.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Core.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Network.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Network.dll',
+   'BINARY'),
+  ('shiboken6\\MSVCP140.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\shiboken6\\MSVCP140.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Gui.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Gui.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Widgets.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Widgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Svg.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Svg.dll',
+   'BINARY'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Pdf.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Pdf.dll',
+   'BINARY'),
+  ('PySide6\\Qt6VirtualKeyboard.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6VirtualKeyboard.dll',
+   'BINARY'),
+  ('libssl-3.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\libssl-3.dll',
+   'BINARY'),
+  ('libcrypto-3.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('shiboken6\\shiboken6.abi3.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\shiboken6\\shiboken6.abi3.dll',
+   'BINARY'),
+  ('PySide6\\MSVCP140.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\MSVCP140.dll',
+   'BINARY'),
+  ('PySide6\\pyside6.abi3.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\pyside6.abi3.dll',
+   'BINARY'),
+  ('python3.dll',
+   'C:\\Users\\Pc '
+   'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\python3.dll',
+   'BINARY'),
+  ('PySide6\\VCRUNTIME140_1.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PySide6\\VCRUNTIME140.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('shiboken6\\VCRUNTIME140.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\shiboken6\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('shiboken6\\VCRUNTIME140_1.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\shiboken6\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PySide6\\MSVCP140_2.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\MSVCP140_2.dll',
+   'BINARY'),
+  ('ucrtbase.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\ucrtbase.dll',
+   'BINARY'),
+  ('PySide6\\MSVCP140_1.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\MSVCP140_1.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Qml.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Qml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-sysinfo-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-kernel32-legacy-l1-1-1.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-kernel32-legacy-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-1.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-fibers-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-fibers-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jdk-21.0.13.10002-hotspot\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('PySide6\\Qt6OpenGL.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6OpenGL.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlModels.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlModels.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlMeta.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlMeta.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlWorkerScript.dll',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlWorkerScript.dll',
+   'BINARY'),
+  ('assets\\banners\\1.12.2.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\banners\\1.12.2.png',
+   'DATA'),
+  ('assets\\banners\\1.16.5.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\banners\\1.16.5.png',
+   'DATA'),
+  ('assets\\banners\\1.21.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\banners\\1.21.png',
+   'DATA'),
+  ('assets\\banners\\1.8.9.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\banners\\1.8.9.png',
+   'DATA'),
+  ('assets\\banners\\latest.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\banners\\latest.png',
+   'DATA'),
+  ('assets\\bg.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\bg.png',
+   'DATA'),
+  ('assets\\icon.ico',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\icon.ico',
+   'DATA'),
+  ('assets\\icon.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\icon.png',
+   'DATA'),
+  ('assets\\logo.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\logo.png',
+   'DATA'),
+  ('assets\\logo_256.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\logo_256.png',
+   'DATA'),
+  ('assets\\manifest.json',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\manifest.json',
+   'DATA'),
+  ('assets\\setup_bg.png',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\setup_bg.png',
+   'DATA'),
+  ('assets\\update_config.json',
+   'E:\\Perfect Launcher\\PerfectLauncher\\assets\\update_config.json',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\INSTALLER',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\METADATA',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\METADATA',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\RECORD',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\RECORD',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\REQUESTED',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\REQUESTED',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\WHEEL',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\WHEEL',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\licenses\\LICENSE',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\licenses\\LICENSE',
+   'DATA'),
+  ('minecraft_launcher_lib-8.0.dist-info\\top_level.txt',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib-8.0.dist-info\\top_level.txt',
+   'DATA'),
+  ('minecraft_launcher_lib\\__init__.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\__init__.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_helper.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_helper.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\__init__.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\__init__.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\forge_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\forge_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\helper_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\helper_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\install_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\install_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\mrpack_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\mrpack_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\runtime_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\runtime_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\shared_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\shared_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\_internal_types\\vanilla_launcher_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\_internal_types\\vanilla_launcher_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\command.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\command.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\exceptions.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\exceptions.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\fabric.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\fabric.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\forge.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\forge.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\install.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\install.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\java_utils.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\java_utils.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\microsoft_account.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\microsoft_account.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\microsoft_types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\microsoft_types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\__init__.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\__init__.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\_base.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\_base.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\_fabric.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\_fabric.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\_fabric_quilt_base.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\_fabric_quilt_base.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\_forge.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\_forge.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\_neoforge.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\_neoforge.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mod_loader\\_quilt.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mod_loader\\_quilt.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\mrpack.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\mrpack.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\natives.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\natives.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\news.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\news.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\py.typed',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\py.typed',
+   'DATA'),
+  ('minecraft_launcher_lib\\quilt.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\quilt.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\runtime.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\runtime.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\types.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\types.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\utils.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\utils.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\vanilla_launcher.py',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\vanilla_launcher.py',
+   'DATA'),
+  ('minecraft_launcher_lib\\version.txt',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\minecraft_launcher_lib\\version.txt',
+   'DATA'),
+  ('setuptools\\_vendor\\jaraco\\text\\Lorem ipsum.txt',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\text\\Lorem '
+   'ipsum.txt',
+   'DATA'),
+  ('certifi\\py.typed',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\certifi\\py.typed',
+   'DATA'),
+  ('certifi\\cacert.pem',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\certifi\\cacert.pem',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_da.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_de.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_en.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_pl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ar.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ka.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_pt_BR.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_en.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_de.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lv.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_zh_TW.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_hu.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fa.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fa.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_cs.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_it.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lt.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_de.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_hr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ko.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_it.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lg.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pt_PT.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pt_PT.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_es.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_kk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_da.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_da.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_pl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_tr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_zh_CN.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_gd.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_zh_TW.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_es.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_bg.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ka.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ar.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sv.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_sk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_cs.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ru.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_gl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_gl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ja.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_bg.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_kk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ka.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_uk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_hu.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fa.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fa.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_en.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ca.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_uk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_hr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sv.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fi.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fi.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_nl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ko.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ca.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_hr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_es.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pt_BR.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_fr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_zh_TW.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_pt_BR.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_sv.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_kk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_lv.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ru.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ca.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_it.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fi.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fi.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_he.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_he.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_nn.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_tr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_tr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_gl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_gl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_nl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_nl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fr.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ja.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_cs.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ko.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_bg.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_nn.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_uk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_zh_CN.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sk.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_zh_CN.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pl.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_gd.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_hu.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ar.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ja.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_he.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_he.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ru.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_nn.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_lg.qm',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_lg.qm',
+   'DATA'),
+  ('base_library.zip',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\build\\PerfectLauncher\\base_library.zip',
+   'DATA')],
+ [],
+ False,
+ False,
+ 1797807300,
+ [('runw.exe',
+   'E:\\Perfect '
+   'Launcher\\PerfectLauncher\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',
+   'EXECUTABLE')],
+ 'C:\\Users\\Pc '
+ 'Leonel\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.dll')
